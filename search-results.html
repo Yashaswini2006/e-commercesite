@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results | PixelPort</title>
+    <link rel="stylesheet" href="css/products.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link rel="icon" type="image/x-icon" href="images/favicon.png">
+</head>
+
+<body>
+    <header>
+        <div class="navbar-container">
+            <img src="images/logo.png" alt="Store Logo" class="logo">
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+            <nav class="navbar" id="navbar">
+                <a href="index.html">Home</a>
+                <a href="products-live.html">Live Products</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="search-container">
+                <form id="search-form" class="search-form">
+                    <input type="text" id="search-input" class="search-input" placeholder="Search products..."
+                        autocomplete="off">
+                    <button type="submit" class="search-btn" aria-label="Search"><i class='bx bx-search'></i></button>
+                </form>
+            </div>
+            <div class="cart-container">
+                <a href="wishlist.html" class="cart-icon" id="wishlist-icon">
+                    <span style="font-size: 1.5rem;">❤️</span>
+                    <span class="cart-badge" id="wishlist-badge">0</span>
+                </a>
+                <a href="cart.html" class="cart-icon" id="cart-icon">
+                    <img src="images/cart.png" alt="Cart" style="height:28px;vertical-align:middle;">
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </a>
+                <a href="login.html" class="login-btn" id="login-btn">
+                    <i class='bx bx-user'></i>
+                    <span>Login</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-live">
+            <div class="hero-graphics">
+                <span class="hero-icon" style="left:10%;animation-delay:0.1s;">🔍</span>
+                <span class="hero-icon" style="left:30%;animation-delay:0.3s;">🛍️</span>
+                <span class="hero-icon" style="left:50%;animation-delay:0.5s;">💎</span>
+                <span class="hero-icon" style="left:70%;animation-delay:0.2s;">⭐</span>
+                <span class="hero-icon" style="left:85%;animation-delay:0.4s;">🎯</span>
+            </div>
+            <h1 class="hero-title-animated">Search Results</h1>
+            <p class="hero-desc-animated">
+                Showing results for: <strong id="search-query">...</strong>
+            </p>
+            <p id="results-count" style="color: #222; margin: 0.5rem 0 0 0;">Finding products...</p>
+        </section>
+
+        <div class="products-grid" id="search-results-list">
+            <!-- Results will be loaded here by JavaScript -->
+        </div>
+
+        <div id="no-results" class="no-results" style="display: none;">
+            <h2>No Products Found</h2>
+            <p>We couldn't find any products matching "<span id="no-results-query"></span>"</p>
+            <a href="products-live.html" class="btn">Browse All Products</a>
+        </div>
+    </main>
+
+    <footer class="footer-live">
+        <div class="footer-contact">
+            Contact us: info@pixelport.com | +91 123-4567-890
+        </div>
+        <p>&copy; 2025 E-commerce Store. All rights reserved.</p>
+    </footer>
+
+    <script src="js/cart-shared.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script type="module" src="js/search-results.js"></script>
+</body>
+
+</html>

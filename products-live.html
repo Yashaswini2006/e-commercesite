@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Products | PixelPort</title>
+  <link rel="stylesheet" href="css/products.css">
+  <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <div class="navbar-container">
+      <img src="images/logo.png" alt="Store Logo" class="logo">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="navbar" id="navbar">
+        <a href="index.html">Home</a>
+        <a href="products-live.html" class="active">Live Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="cart-container">
+        <a href="wishlist.html" class="cart-icon" id="wishlist-icon">
+          <span style="font-size: 1.5rem;">❤️</span>
+          <span class="cart-badge" id="wishlist-badge">0</span>
+        </a>
+        <a href="cart.html" class="cart-icon" id="cart-icon">
+          <img src="images/cart.png" alt="Cart" style="height:28px;vertical-align:middle;">
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="login-btn" id="login-btn">
+          <i class='bx bx-user'></i>
+          <span>Login</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-live">
+      <div class="hero-graphics">
+        <span class="hero-icon" style="left:10%;animation-delay:0.1s;">🎧</span>
+        <span class="hero-icon" style="left:30%;animation-delay:0.3s;">💻</span>
+        <span class="hero-icon" style="left:50%;animation-delay:0.5s;">⌚</span>
+        <span class="hero-icon" style="left:70%;animation-delay:0.2s;">🔊</span>
+        <span class="hero-icon" style="left:85%;animation-delay:0.4s;">🛒</span>
+      </div>
+      <h1 class="hero-title-animated">Live Products</h1>
+      <p class="hero-desc-animated">Browse our latest products, updated instantly from our database.</p>
+    </section>
+
+    <!-- Category Filter Section -->
+    <section class="category-section">
+      <div class="category-container">
+        <h2>Filter by Category</h2>
+        <div class="category-filters">
+          <button class="category-btn active" data-category="all">
+            <i class='bx bx-grid-alt'></i>
+            All Products
+          </button>
+          <button class="category-btn" data-category="laptop">
+            <i class='bx bx-laptop'></i>
+            Laptops
+          </button>
+          <button class="category-btn" data-category="headphones">
+            <i class='bx bx-headphone'></i>
+            Headphones
+          </button>
+          <button class="category-btn" data-category="smartwatch">
+            <i class='bx bx-time'></i>
+            Smart Watches
+          </button>
+          <button class="category-btn" data-category="mobile">
+            <i class='bx bx-mobile'></i>
+            Smartphones
+          </button>
+          <button class="category-btn" data-category="accessories">
+            <i class='bx bx-usb'></i>
+            Accessories
+          </button>
+          <button class="category-btn" data-category="audio">
+            <i class='bx bx-speaker'></i>
+            Audio
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <div class="products-grid" id="products-list">
+      <!-- Products will be loaded here -->
+    </div>
+  </main>
+
+  <footer class="footer-live">
+    <div class="footer-contact">
+      Contact us: info@pixelport.com | +91 123-4567-890
+    </div>
+    <p>&copy; 2025 E-commerce Store. All rights reserved.</p>
+  </footer>
+
+  <!-- Load Shared Cart + Firebase + Your JS -->
+  <script src="js/cart-shared.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script type="module" src="js/products-live.js"></script>
+</body>
+
+</html>

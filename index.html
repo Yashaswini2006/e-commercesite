@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+  <title>PixelPort</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+
+  <style>
+    header nav {
+      display: flex;
+      justify-content: space-between;
+      /* Pushes elements to edges */
+      align-items: center;
+
+    }
+
+
+    .cart-container {
+      display: flex;
+      align-items: center;
+
+      gap: 20px;
+    }
+
+
+    .wishlist-icon,
+    .cart-icon {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+
+
+    .login-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5px 10px;
+    }
+
+
+    .wishlist-badge,
+    .cart-badge {
+      position: absolute;
+      top: -5px;
+      right: -10px;
+      font-size: 0.7em;
+
+    }
+
+
+    .search-container {
+
+      flex-grow: 0;
+      margin: 0 15px;
+
+    }
+  </style>
+</head>
+
+<body class="intro-active">
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="true">
+    <div class="intro-logo">
+      <span class="intro-emoji"><img src="images/logo.png" style="width: 500px;height: 500px;"></span>
+      <span class="intro-title">Welcome......</span>
+    </div>
+  </div>
+  <header>
+    <nav>
+      <div class="logo"><img src="images/logo_small.png" style="width: 25px;height: 25px;"> PixelPort</div>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        <i class='bx bx-menu'></i>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="products-live.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="search-container">
+        <form id="search-form" class="search-form">
+          <input type="text" id="search-input" class="search-input" placeholder="Search products..." autocomplete="off">
+          <button type="submit" class="search-btn" aria-label="Search"><i class='bx bx-search'></i></button>
+        </form>
+      </div>
+      <div class="cart-container">
+        <a href="wishlist.html" class="wishlist-icon" id="wishlist-icon" title="Wishlist">
+          ❤️
+          <span class="wishlist-badge" id="wishlist-badge">0</span>
+        </a>
+        <a href="cart.html" class="cart-icon" id="cart-icon">
+          🛒
+          <span class="cart-badge" id="cart-badge">0</span>
+        </a>
+        <a href="login.html" class="login-btn" id="login-btn">
+          <i class='bx bx-user'></i>
+          <span>Login</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <br><br><br><br>
+    <section class="hero" id="home">
+      <h1>Welcome to PixelPort</h1>
+      <p>Discover amazing products at unbeatable prices</p>
+      <a href="products-live.html" class="btn">Shop Now</a>
+    </section>
+    <section class="products" id="products">
+      <h2>Featured Products</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-image"><img src="images/headphone.png" alt=""></div>
+          <div class="product-info">
+            <h3 class="product-title">Premium Headphones</h3>
+            <div class="product-price">₹5000</div>
+            <button class="add-to-cart" data-name="Premium Headphones" data-price="5000"
+              data-image="images/headphone.png">Add to Cart <span class="cart-emoji"
+                aria-hidden="true">🛒</span></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/smartwatch2.png" alt=""></div>
+          <div class="product-info">
+            <h3 class="product-title">Smart Watch</h3>
+            <div class="product-price">₹10000</div>
+            <button class="add-to-cart" data-name="Smart Watch" data-price="10000"
+              data-image="images/smartwatch2.png">Add to Cart <span class="cart-emoji"
+                aria-hidden="true">🛒</span></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/speaker.png" alt=""></div>
+          <div class="product-info">
+            <h3 class="product-title">Wireless Speaker</h3>
+            <div class="product-price">₹12000</div>
+            <button class="add-to-cart" data-name="Wireless Speaker" data-price="12000"
+              data-image="images/speaker.png">Add to Cart <span class="cart-emoji" aria-hidden="true">🛒</span></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/wirelessmouse.png" alt=""></div>
+          <div class="product-info">
+            <h3 class="product-title">Gaming Mouse</h3>
+            <div class="product-price">₹5000</div>
+            <button class="add-to-cart" data-name="Gaming Mouse" data-price="5000"
+              data-image="images/wirelessmouse.png">Add to Cart <span class="cart-emoji"
+                aria-hidden="true">🛒</span></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image">🔌</div>
+          <div class="product-info">
+            <h3 class="product-title">USB-C Cable</h3>
+            <div class="product-price">₹800</div>
+            <button class="add-to-cart" data-name="USB-C Cable" data-price="800">Add to Cart <span class="cart-emoji"
+                aria-hidden="true">🛒</span></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/laptop.png" alt=""></div>
+          <div class="product-info">
+            <h3 class="product-title">Laptop</h3>
+            <div class="product-price">₹120000</div>
+            <button class="add-to-cart" data-name="Laptop" data-price="120000" data-image="images/laptop.png">Add to
+              Cart <span class="cart-emoji" aria-hidden="true">🛒</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="products" id="products">
+      <h2>Featured Brands</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-image"><img src="images/logo/asus.png" alt="ASUS" width="200px"></div>
+          <div class="product-info">
+            <h3 class="product-title">ASUS</h3>
+            <button class="btn">See more <i class='bx  bx-arrow-right-stroke'></i></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/logo/samsung.png" alt="SAMSUNG" width="200px"></div>
+          <div class="product-info">
+            <h3 class="product-title">SAMSUNG</h3>
+            <button class="btn">See more <i class='bx  bx-arrow-right-stroke'></i></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/logo/nvidia.png" alt="NVIDIA" width="200px"></div>
+          <div class="product-info">
+            <h3 class="product-title">NVIDIA</h3>
+            <button class="btn">See more <i class='bx  bx-arrow-right-stroke'></i></button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-image"><img src="images/logo/intel.png" alt="INTEL" width="200px"></div>
+          <div class="product-info">
+            <h3 class="product-title">INTEL</h3>
+            <button class="btn">See more <i class='bx  bx-arrow-right-stroke'></i></button>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <button id="scrollTopBtn"><i class='bx bx-arrow-up-stroke'></i></button>
+
+  <footer>
+    <div class="footer-socials">
+      <h4 style="margin-top: 0px;">Connect to us @</h4>
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter"><img src="images/twitter.png"
+          style="width: 25px;"></a>
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook"><img src="images/facebook.png"
+          style="width: 25px;"></a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram"><img src="images/instagram.png"
+          style="width: 25px;"></a>
+      <a href="mailto:info@pixelport.com" aria-label="Email"><img src="images/mail.png" style="width: 25px;"></a>
+    </div>
+    <div class="footer-contact">
+      Contact us: info@pixelport.com | +91 123-4567-890
+    </div>
+    <p>&copy; 2025 PixelPort. All rights reserved.</p>
+  </footer>
+  <script src="js/cart-shared.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
