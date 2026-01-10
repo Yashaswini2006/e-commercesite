@@ -57,20 +57,18 @@ header {
     margin-left: 2rem;
     display: flex;
     align-items: center;
-    gap: 0.25rem;
+    gap: 20px;
 }
 
+.wishlist-icon,
 .cart-icon {
-    display: inline-block;
-    cursor: pointer;
     position: relative;
-    color: #222;
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
     text-decoration: none;
-    transition: transform 0.3s ease;
-}
-
-.cart-icon:hover {
-    transform: scale(1.1);
+    color: #222;
+    font-size: 1.5rem;
 }
 
 .login-btn {
@@ -104,8 +102,8 @@ header {
 
 .cart-badge {
     position: absolute;
-    top: 3px;
-    right: -40px;
+    top: -5px;
+    right: -10px;
     background: #ffffff;
     color: #000000;
     border-radius: 80px;
